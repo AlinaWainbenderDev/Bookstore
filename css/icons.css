@@ -1,0 +1,41 @@
+.herz-icon{
+    color: rgb(183,91,72);
+}
+
+.icon img{
+    width: 140px;
+    height: auto;
+}
+
+.icon{
+    border-bottom: 3px solid;
+    border-color: rgb(232,236,214);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.comment-icon{
+    background-color: rgb(232,236,214);
+    width: 60px;
+}
+
+.comment-icon:hover{
+    cursor: pointer;
+}
+
+@media (max-width:480px){
+
+    .comment-icon{
+        width: 40px;
+    }
+
+    .commentButton{
+        margin-left: 10px;
+    }
+
+    .icon img{
+        width: 80px;   
+    }
+}

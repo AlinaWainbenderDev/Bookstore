@@ -1,0 +1,157 @@
+
+.bookTitles{
+    border-bottom: 3px solid;
+    border-color: rgb(232,236,214);
+    width: 100%;
+    text-align: center;
+}
+
+.like-button{
+    background-color: rgb(232,236,214);
+    color: rgb(232,236,214);
+    border: 2px solid #E8E8E8;
+    margin-left: 5px;
+}
+
+.like-button:hover{
+    cursor: pointer;
+}
+
+.book{
+  width: 600px;
+  height: auto;
+  border: 5px solid rgb(232,236,214);
+  border-radius: 10px;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  background-color:rgb(183,91,72);
+}
+
+.show-more-comments{
+    background-color:rgb(232,236,214);
+    text-align: center;
+    border-radius: 10px;
+}
+
+.styleLoadCommentsButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.show-more-comments:hover{
+    cursor: pointer;
+}
+
+.commentButton{
+    background-color: rgb(232,236,214);
+    border-radius: 10px;
+}
+
+.priceAndLikes{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 3px solid;
+}
+
+.priceBook{
+    border: 2px solid;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    color: rgb(183,91,72);
+    background-color: rgb(232,236,214);
+}
+
+.styleLikesBook{
+    width: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.informationSection{
+    border-bottom: 3px solid;
+    border-color: rgb(232,236,214);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+table{
+    border-spacing: 15px;
+    text-align: left;
+}
+
+.addCommentSection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.inputStyle{
+    border-radius: 10px; 
+    background-color: rgb(232,236,214);
+    border: solid 1px;
+    width: 450px;
+    height: 30px;
+}
+
+.inputContainers{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 5px; 
+}
+
+.inputStyle:hover{
+    cursor: pointer;
+}
+
+@media (max-width:768px){
+
+    .book{
+    width: 450px;
+    }
+
+    .inputStyle{
+        width: 320px;
+    }
+}
+
+@media (max-width:480px){
+
+    .book{
+    width: 300px;
+    height: auto;
+    padding: 10px;
+    }
+
+    .priceBook{
+        width: 60px;
+    }
+
+    .addCommentSection{
+        width: 70px;
+    }
+
+    .inputStyle{
+        border-radius: 10px; 
+        background-color: rgb(232,236,214);
+        border: solid 1px;
+        width: 200px;
+        font-size: 12px;
+    }
+}

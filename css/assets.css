@@ -1,0 +1,29 @@
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../assets/fonts/figtree-v8-latin-regular.woff2) format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+} 
+
+* { 
+  box-sizing: border-box; 
+}
+
+body{
+    font-family: "Figtree", sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color:rgb(232,236,214);
+  font-size: 24px;
+}
+
+a:hover{
+  cursor: pointer;
+}
